@@ -2,12 +2,14 @@
 
 الأمة الآن منصة إسلامية لمشاركة الفيديو والتواصل، باللغتين العربية والإنجليزية. تُبنى المنصة بشكل مفتوح، وكل مستودعاتها هنا.
 
-Al Ummah Now is an Islamic video and community platform, in English and Arabic. Channels share videos, Shorts, playlists and posts. People watch, comment, subscribe and share. One sign-in serves the websites and the Studio apps. The web runs on Cloudflare Workers. Native apps for phones, TVs and desktops are in development, with preview builds for some platforms.
-
+Al Ummah Now is an Islamic video and community platform in English and Arabic. GitHub hosts previews for Android Studio and the Windows and Linux apps.
 - The public site: **[www.alummahnow.net](https://www.alummahnow.net)**
 - Watch and upload: **[videos.alummahnow.net](https://videos.alummahnow.net)**
 - Sign in and manage your account: **[auth.alummahnow.net](https://auth.alummahnow.net)**
 - How it works and how it is built: **[alummahnow.dev](https://alummahnow.dev)**
+
+- Service availability: **[Status](https://status.alummahnow.net)**
+- App previews: **[Android Studio](https://github.com/Al-Ummah-Now/AlUmmahNowAndroid/releases)** and **[Desktop and Tizen](https://github.com/Al-Ummah-Now/AlUmmahNowDesktop/releases)**
 
 ## Our repositories
 
@@ -19,9 +21,9 @@ Al Ummah Now is an Islamic video and community platform, in English and Arabic. 
 | [AlUmmahNowUI](https://github.com/Al-Ummah-Now/AlUmmahNowUI) | The public website (www.alummahnow.net), the scholar sites (alummahnow.org) and the developer site (alummahnow.dev) |
 | [AlUmmahNowCMS](https://github.com/Al-Ummah-Now/AlUmmahNowCMS) | Content management for the website |
 | [AlUmmahNowCore](https://github.com/Al-Ummah-Now/AlUmmahNowCore) | Shared Rust library for the native apps, with Swift, Kotlin and C# bindings |
-| [AlUmmahNowApple](https://github.com/Al-Ummah-Now/AlUmmahNowApple) | Apps for iPhone, iPad, Apple TV and Mac |
-| [AlUmmahNowAndroid](https://github.com/Al-Ummah-Now/AlUmmahNowAndroid) | Apps for Android phones and tablets; the TV app is in progress |
-| [AlUmmahNowDesktop](https://github.com/Al-Ummah-Now/AlUmmahNowDesktop) | Apps for Windows and Linux, and a Samsung TV (Tizen) package |
+| [AlUmmahNowApple](https://github.com/Al-Ummah-Now/AlUmmahNowApple) | App targets for iPhone, iPad, Apple TV and Mac |
+| [AlUmmahNowAndroid](https://github.com/Al-Ummah-Now/AlUmmahNowAndroid) | Phone and tablet apps, with a TV target for Android TV, Google TV and Fire TV |
+| [AlUmmahNowDesktop](https://github.com/Al-Ummah-Now/AlUmmahNowDesktop) | Windows and Linux apps and an unsigned Samsung Tizen preview package |
 | [AlUmmahNowTools](https://github.com/Al-Ummah-Now/AlUmmahNowTools) | Staff tools for bulk video import |
 | [AlUmmahNowWiki](https://github.com/Al-Ummah-Now/AlUmmahNowWiki) | Documentation for every repository: system map, releases, auth and specs |
 | [.github](https://github.com/Al-Ummah-Now/.github) | This organisation profile |
